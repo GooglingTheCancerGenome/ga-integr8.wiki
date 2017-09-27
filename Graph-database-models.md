@@ -1,3 +1,3 @@
-![](https://drive.google.com/open?id=0Bzb7xfqjZApTQUZUSldRNmx0OXM)
+![](https://lh3.googleusercontent.com/X_QLS2qEli0JVvrLvwY-6xSbz0dFr9stKIRZ5Fj6ukciHChVMlaYHLwLSyRzOQkOEicjxBYgSW3dsso=w2880-h2074-rw)
 
-![](https://drive.google.com/open?id=0Bzb7xfqjZApTUE1ISlJVR0lYOTQ)
+![](https://lh6.googleusercontent.com/WtfWyWChjYiQe3P8Q0a42CnCJulhrwafDs_mbrfZ_TOrRFDLb231lAC-md_lMDRcXaJ8VxgvZ406j9I=w2880-h2074)
