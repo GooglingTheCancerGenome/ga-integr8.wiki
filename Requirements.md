@@ -36,5 +36,5 @@
 
 **Tools:**
 
-**References:***
+**References:**
 - [Common file formats](https://www.encodeproject.org/help/file-formats/) used by the ENCODE Consortium
