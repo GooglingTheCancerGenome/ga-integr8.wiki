@@ -1,1 +1,0 @@
-* Neo4j SPARQL extension plugin: https://github.com/lszeremeta/neo4j-sparql-extension-yars
