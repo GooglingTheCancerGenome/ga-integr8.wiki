@@ -1,5 +1,3 @@
-**Data sets (incl. file formats):**
-
 **Regulatory elements:**
 - (\!) Promoters -> ENCODE 
 - (\!) Enhancers -> ENCODE
