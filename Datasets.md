@@ -1,3 +1,8 @@
+**Core data sources**
+- our current use case
+
+**Potential data sources**
+
 **Regulatory elements:**
 - (\!) Promoters -> ENCODE 
 - (\!) Enhancers -> ENCODE
