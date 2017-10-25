@@ -39,3 +39,5 @@
 
 **References:**
 - [Common file formats](https://www.encodeproject.org/help/file-formats/) used by the ENCODE Consortium
+
+Example for describing data sources: https://github.com/candYgene/pbg-ld/wiki/SGN-tomato-data-description
