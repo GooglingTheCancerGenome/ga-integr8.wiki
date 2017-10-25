@@ -13,8 +13,23 @@ Format:
 
 **Steps**
 
+(needs more details)
 
+1. Process SV input file (specify which file):
+   - Sorting by chromosome 1, then chromosome 2. Numbers come before X and Y. Coordinates should be ascending 
+     and the start position should come before the end position.
 
+2. Annotate the SVs with gene-based features
+   - Read dataset MP_Genelist_HGNC_v2.txt
+   - Search for all genes within 2 Mb (before and after) of each SV (using the left-most start and right-most
+     end)
+   - Obtain the identifiers, pLI and RVIS scores, and HPO terms of these genes
+
+3. Annotate the SVs with TAD-based features
+   - Read tads.txt (describe this file, it is the processed file which merges the separate per-celltype files)
+   - Compute which TADs each SV overlaps with (defining overlap as matching at least 1 bp)
+
+4. Generating output (see output)
 
 **Output**
 
@@ -27,7 +42,10 @@ Example:
 
 Per-column description (within-column separation debatable):
 
+Each SV has a list of all annotations, if there are multiple genes, these are for now reported on one line (not definite, can be updated where needed)
+
 ...
+
 
 
 
