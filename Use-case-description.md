@@ -2,20 +2,27 @@ Goal: Ranking genomic structural variants associated with cancer by integrating 
 
 Input-Steps-Output
 
-1. Description of the annotation process for a first selection of two datasets (genes and TADs) that can be used to determine the best (meaning of best to be specified) setup (database type, optimization, ...) for annotation.
+1. Description of the annotation process for a first selection of two datasets (genes and TADs) that can be used to determine the best setup (database type, optimization, ...) for annotation of large sets of SVs.
 
 **Input**
 
-Dataset: (add full TP gene set with 70000)
-Description: 
-Source: (add jupyter notebook)
-Format: 
+For initial testing, a smaller test set can be used:
+
+Dataset: TP.txt
+Description: list of 127 SVs 
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5307971/, SVs (multiple types) classified as 'pathogenic' from patients with ID. 
+Format: tab-delimited
+
+Eventually, we will be using a larger set of true positives:
+
+Dataset: (to be completed)
+Description: list of approximately 50000 pathogenic SVs of varying SV types, found in multiple patients with varying cancer types
+Source: In-house
+Format: tab-delimited
 
 **Steps**
 
-(needs more details)
-
-1. Process SV input file (specify which file):
+1. Process SV input file (either of the files above should work):
    - Sorting by chromosome 1, then chromosome 2. Numbers come before X and Y. Coordinates should be ascending 
      and the start position should come before the end position.
 
@@ -26,7 +33,7 @@ Format:
    - Obtain the identifiers, pLI and RVIS scores, and HPO terms of these genes
 
 3. Annotate the SVs with TAD-based features
-   - Read tads.txt (describe this file, it is the processed file which merges the separate per-celltype files)
+   - Read tads.txt (see datasets page for details)
    - Compute which TADs each SV overlaps with (defining overlap as matching at least 1 bp)
 
 4. Generating output (see output)
@@ -40,12 +47,21 @@ Example:
 
 `1	1736435	1736435	10	1843621	1843623	ID1,ID2,ID3	ENSG00000223972,ENSG00000222623	NA,1.35381157129201e-10	NA,96.68621701	HP:0001744,HP:0002721,HP:0001876`
 
-Per-column description (within-column separation debatable):
+Per-column description (within-column separation character being debatable):
 
-Each SV has a list of all annotations, if there are multiple genes, these are for now reported on one line (not definite, can be updated where needed)
+Column 1, 'Chromosome 1': name of the first chromosome on which the SV is located
+Column 2, 'Start 1': start position of the SV on the first chromosome
+Column 3, 'End 1': end position of the SV on the first chromosome
+Column 4, 'Chromosome 2': name of the second chromosome on which the SV is located
+Column 5, 'Start 2': start position of the SV on the second chromosome
+Column 6, 'End 2': end position of the SV on the second chromosome
+Column 7, 'Overlapping TADs': IDs of the TADs that the SV overlaps with
+Column 8, 'Nearby gene IDs': IDs of genes that are within 2 Mb of the SV
+Column 9, 'pLI': pLI score of the genes within 2 Mb
+Column 10, 'RVIS': RVIS score of the genes within 2 Mb
+Column 11, 'HPO': HPO terms that are associated with the genes within 2 Mb. 
 
-...
 
-
+The first 6 columns are related to the SV, which are directly extracted from the input file. The rest of the columns represent annotations. 
 
 
