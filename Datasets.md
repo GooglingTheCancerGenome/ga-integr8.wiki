@@ -3,10 +3,10 @@
 
 **Genes**
 
-Dataset: MP_Genelist_HGNC_v2.txt
-Description: List of all protein-coding genes and pre-selected gene annotations
-Source: in-house (HPC)
-Format: tab-separated
+Dataset: MP_Genelist_HGNC_v2.txt <br />
+Description: List of all protein-coding genes and pre-selected gene annotations <br />
+Source: in-house (HPC) <br />
+Format: tab-separated <br />
 
 Example:
 
@@ -14,15 +14,30 @@ Example:
 
 Per column description:
 
- ...
-
+Column1, 'hgnc_symbol': unique name associated to a gene (source: https://www.genenames.org/) <br />
+Column 2, 'entrezgene': Entrez identifier of a gene <br />
+Column 3, 'ensembl_gene_id': Ensembl identifier of a gene (source: https://www.ensembl.org/info/genome/stable_ids/index.html) <br />
+Column 4, 'refseq_mrna': refseq mRNA identifiers associated with the gene (source: https://www.ncbi.nlm.nih.gov/refseq/) <br />
+Column 5, 'chromosome_name': name of the chromosome the gene is located on, formatted as e.g. 1 or X, without the 'chr' prefix. <br /> 
+Column 6, 'start_position': coordinates of the start position of the gene <br />
+Column 7, 'end_position': coordinates of the end position of the gene <br />
+Column 8, 'strand': strand orientation of the gene, either 1 or -1. <br /> 
+Column 9, 'phenotype_description': string of phenotype information associated with that gene (source: ?) <br />
+Column 10, 'Transcription_Start_Site': TSS coordinates of the gene. <br />
+Column 11, 'pLI': pathogenic variant burden score of the gene (see: http://blog.gene-talk.de/?p=639) <br />
+Column 12, 'RVIS': residual variation intolerance score (see: http://genic-intolerance.org/about.jsp) <br />
+Column 13, 'Entrez_gene_name': gene name associated with the Entrez gene identifier. <br />
+Column 14, 'HPO_Terms': text string explaining HPO IDs in words. <br />
+Column 15 'HPO_Term_IDs': HPO IDs associated with the gene (source: http://human-phenotype-ontology.github.io/about.html) <br />
+Column 16, 'Number_HPO_Terms_Gene': Number of HPO terms associated with the gene. <br />
+Column 17, 'redin_score': ? (source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5032982/) <br />
 
 **TADs** 
 
-Dataset: tads/*.txt
-Description: List of all TADs across multiple cell types
-Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5478386/
-Format: tab-separated
+Dataset: tads/*.txt <br />
+Description: List of all TADs across multiple cell types <br />
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5478386/, Table S3 <br />
+Format: tab-separated. Each file lists the TADs in one cell type. <br />
 
 Example:
 
@@ -30,7 +45,9 @@ Example:
 
 Per column description:
 
-...
+Column 1, 'Chromosome': chromosome name that the TAD is located on <br />
+Column 2, 'Start': start position of the TAD <br />
+Column 3, 'End': end position of the TAD <br />
 
 
 
