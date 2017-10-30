@@ -8,17 +8,17 @@ Input-Steps-Output
 
 For initial testing, a smaller test set can be used:
 
-Dataset: TP.txt
-Description: list of 127 SVs 
-Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5307971/, SVs (multiple types) classified as 'pathogenic' from patients with ID. 
-Format: tab-delimited
+Dataset: TP.txt <br />
+Description: list of 127 SVs <br />
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5307971/, SVs (multiple types) classified as 'pathogenic' from patients with ID. <br />
+Format: tab-delimited<br />
 
 Eventually, we will be using a larger set of true positives:
 
-Dataset: (to be completed)
-Description: list of approximately 50000 pathogenic SVs of varying SV types, found in multiple patients with varying cancer types
-Source: In-house
-Format: tab-delimited
+Dataset: (to be completed)<br />
+Description: list of approximately 50000 pathogenic SVs of varying SV types, found in multiple patients with varying cancer types<br />
+Source: In-house<br />
+Format: tab-delimited<br />
 
 **Steps**
 
@@ -49,17 +49,17 @@ Example:
 
 Per-column description (within-column separation character being debatable):
 
-Column 1, 'Chromosome 1': name of the first chromosome on which the SV is located
-Column 2, 'Start 1': start position of the SV on the first chromosome
-Column 3, 'End 1': end position of the SV on the first chromosome
-Column 4, 'Chromosome 2': name of the second chromosome on which the SV is located
-Column 5, 'Start 2': start position of the SV on the second chromosome
-Column 6, 'End 2': end position of the SV on the second chromosome
-Column 7, 'Overlapping TADs': IDs of the TADs that the SV overlaps with
-Column 8, 'Nearby gene IDs': IDs of genes that are within 2 Mb of the SV
-Column 9, 'pLI': pLI score of the genes within 2 Mb
-Column 10, 'RVIS': RVIS score of the genes within 2 Mb
-Column 11, 'HPO': HPO terms that are associated with the genes within 2 Mb. 
+Column 1, 'Chromosome 1': name of the first chromosome on which the SV is located<br />
+Column 2, 'Start 1': start position of the SV on the first chromosome<br />
+Column 3, 'End 1': end position of the SV on the first chromosome<br />
+Column 4, 'Chromosome 2': name of the second chromosome on which the SV is located<br />
+Column 5, 'Start 2': start position of the SV on the second chromosome<br />
+Column 6, 'End 2': end position of the SV on the second chromosome<br />
+Column 7, 'Overlapping TADs': IDs of the TADs that the SV overlaps with<br />
+Column 8, 'Nearby gene IDs': IDs of genes that are within 2 Mb of the SV<br />
+Column 9, 'pLI': pLI score of the genes within 2 Mb<br />
+Column 10, 'RVIS': RVIS score of the genes within 2 Mb<br />
+Column 11, 'HPO': HPO terms that are associated with the genes within 2 Mb. <br />
 
 
 The first 6 columns are related to the SV, which are directly extracted from the input file. The rest of the columns represent annotations. 
