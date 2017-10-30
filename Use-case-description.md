@@ -13,6 +13,18 @@ Description: list of 127 SVs <br />
 Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5307971/, SVs (multiple types) classified as 'pathogenic' from patients with ID. <br />
 Format: tab-delimited<br />
 
+Example:
+
+`2	5	149016758	119485964	"-/+"`
+
+Per-column description:
+
+Column 1, 'Chromosome 1': first chromosome on which the SV is located (lower name always comes first)
+Column 2, 'Chromosome 2': second chromosome on which the SV is located (Chromosome 1 is first sorted, then Chromosome 2)
+Column 3, 'Position 1': breakpoint position on chromosome 1 (this dataset assumes the same start and end position)
+Column 4, 'Position 2': breakpoint position on chromosome 2
+Column 5, 'Orientation': orientation of the SV. Currently not used. 
+
 Eventually, we will be using a larger set of true positives:
 
 Dataset: (to be completed)<br />
