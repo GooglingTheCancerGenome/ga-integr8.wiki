@@ -8,8 +8,8 @@ Input-Steps-Output
 
 For initial testing, a smaller test set can be used:
 
-Dataset: TP.txt <br />
-Description: list of 127 SVs <br />
+Dataset: TP.txt [ new set ]; TN.txt (TBA, derived from [IGSR](http://www.internationalgenome.org/))<br />
+Description: list of 127 SVs [ 70,000 ] <br />
 Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5307971/, SVs (multiple types) classified as 'pathogenic' from patients with ID. <br />
 Format: tab-delimited<br />
 
